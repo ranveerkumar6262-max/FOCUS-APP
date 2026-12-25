@@ -1,0 +1,6 @@
+{
+  "name": "FocusNEET",
+  "description": "Calm, distraction-free study timer, Focus Shield app blocker, NEET countdown, syllabus tracker, and analytics dashboard for medical entrance aspirants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

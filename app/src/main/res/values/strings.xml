@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">FocusNEET</string>
+    <string name="nav_home">Focus</string>
+    <string name="nav_blocker">Shield</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_syllabus">Syllabus</string>
+
+    <string name="overlay_title">Stay Focused, Future Doctor!</string>
+    <string name="overlay_subtitle">This app is shielded during your active focus session. Every minute you protect brings your white coat closer.</string>
+    <string name="overlay_return_button">Return to Study Session</string>
+
+    <string name="strict_mode_title">Strict Mode Active</string>
+    <string name="strict_mode_desc">Complete a quick challenge to pause or end this session early.</string>
+
+    <string name="blocker_prototype_title">Focus Shield Prototype Mode</string>
+    <string name="blocker_prototype_desc">OS-level app interception requires UsageStatsManager, AccessibilityService, and Overlay permissions. Use Simulate Launch below to test the real blocking overlay and distraction log.</string>
+</resources>
